@@ -33,7 +33,8 @@ Start at 0. Add points; cite each addition. Max 10.
 | ID | Signal | Points |
 |----|--------|--------|
 | **2a** | Company size credibly 50–500 employees (or 30–49 with strong pain + budget) | +2 |
-| **2b** | Clear operational / RevOps / workflow pain stated (manual work, broken handoffs, data ops) | +3 |
+| **2b** | Clear operational pain — **named** broken process, handoff, or manual workflow | +3 |
+| **2b-lite** | Category evaluation only ("evaluating automation", "looking at vendors") with **no named system** | +1 |
 | **2c** | Budget or investment language ("approved", "spend", "vendor", "this quarter") | +2 |
 | **2d** | Decision maker or strong influencer (Founder, C-suite, VP Ops/RevOps/Sales) | +2 |
 | **2e** | Timeline ≤ 90 days or active evaluation | +1 |

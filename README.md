@@ -23,7 +23,7 @@ Paste these three — each should land on a **different tier**:
 
 1. `VP Ops, 180-employee logistics SaaS, "we're drowning in manual onboarding between Salesforce and NetSuite, budget approved this quarter"` → **HOT**
 2. `Founder, 12-person agency, "curious about AI, no timeline"` → **COLD or DISQUALIFY**
-3. `Director RevOps, 90 employees, "evaluating workflow automation, call in 2 weeks"` → **WARM**
+3. `Director RevOps, 90 employees, "evaluating workflow automation, call in 2 weeks"` → **WARM** (2b-lite, not full 2b — no named broken system)
 
 ## Folder map
 

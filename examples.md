@@ -65,13 +65,13 @@ Company: ClearPath HR (~90 employees)
 
 - **TIER:** WARM
 - **SCORE:** 6/10
-- **RULES:** 2a, 2b, 2d, 3b, 4b, 6a
+- **RULES:** 2a, 2b-lite, 2d, 3b, 4b, 6a
 - **NEXT ACTION:** Nurture — send case study in 3 days, follow up in 14 days.
 - **ARTIFACT:**
 
 ```text
 [Lead Alert] WARM: James Ortiz @ ClearPath HR
-Score 6/10 — RevOps, 90 emp, evaluation mode, 60–90d horizon.
+Score 6/10 — RevOps, 90 emp, vendor evaluation mode (2b-lite), 60–90d horizon.
 Action: nurture sequence, no Matt calendar yet.
 ```
 
