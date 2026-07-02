@@ -23,6 +23,10 @@ Subject: [Lead Alert] {TIER}: {Name} from {Company}
 
 Suggested line to lead (HOT/WARM only):
 "{paste-ready reply}"
+
+FLAG tier: include the hold question from rules.md §5a in the draft body (no suggested reply until answered).
+
+DISQUALIFY tier: include polite pass wording in the draft body.
 ```
 
 ## Sheet row (optional paste to CRM/Sheets)

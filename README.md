@@ -1,5 +1,7 @@
 # Realee Lead Desk
 
+**Runtime wiring →** [`reference/integrations.md`](reference/integrations.md) · **Forge wiki →** `.forge/knowledge/forge-ops/realee-lead-desk-runtime.md` (The Forge monorepo)
+
 **Paste an inbound lead → get a tier, score, next action, and draft alert — not a summary essay.**
 
 Built for solo founders and small GTM teams selling B2B services who waste afternoons re-qualifying the same inbound shapes.
@@ -34,6 +36,7 @@ Paste these three — each should land on a **different tier**:
 | `rules.md` | Short-circuit decision tree + scoring |
 | `examples.md` | Worked classifications |
 | `reference/` | ICP, rubric, disqualifiers, output shape |
+| `reference/integrations.md` | Composio wire-up contract (Gmail, Sheets, Slack) |
 
 ## License
 

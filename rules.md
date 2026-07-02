@@ -74,4 +74,11 @@ If **2a** cannot be assessed (no company size hint) AND score would be ≥5 → 
 
 ## 6. Draft artifact (6a)
 
-Always produce the internal alert block from `reference/output-format.md`. HOT and WARM include a draft Matt can paste to Slack or forward to hello@realee.ai.
+Always produce the internal alert block from `reference/output-format.md` for **every tier** (HOT, WARM, COLD, FLAG, DISQUALIFY).
+
+| Tier | Draft content |
+|------|----------------|
+| HOT / WARM | Full alert + suggested reply line to lead |
+| FLAG | Alert + the one hold question from §5a (employee count) |
+| COLD | Internal alert; no suggested reply line |
+| DISQUALIFY | Internal alert + polite pass wording (do not nurture) |
