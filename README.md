@@ -1,6 +1,6 @@
 # Realee Lead Desk
 
-**Runtime wiring →** [`reference/integrations.md`](reference/integrations.md) · **Forge wiki →** `.forge/knowledge/forge-ops/realee-lead-desk-runtime.md` (The Forge monorepo)
+**ICM Comp #8 Wildcard submission** — portable folder operator for competition and Claude Projects.
 
 **Paste an inbound lead → get a tier, score, next action, and draft alert — not a summary essay.**
 
@@ -36,7 +36,6 @@ Paste these three — each should land on a **different tier**:
 | `rules.md` | Short-circuit decision tree + scoring |
 | `examples.md` | Worked classifications |
 | `reference/` | ICP, rubric, disqualifiers, output shape |
-| `reference/integrations.md` | Composio wire-up contract (Gmail, Sheets, Slack) |
 
 ## License
 
